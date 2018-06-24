@@ -1,5 +1,5 @@
 Project documentation is stored here:
 
-API
-Architecture
-Processes
+* API
+* Architecture
+* Processes
